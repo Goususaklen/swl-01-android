@@ -1,0 +1,2 @@
+rootProject.name = "SWL-01"
+include ':app'
