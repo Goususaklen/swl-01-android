@@ -4,7 +4,7 @@
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 
     <application
-        android:label="SWL-01"
+        android:label="C7"
         android:theme="@style/AppTheme"
         android:usesCleartextTraffic="true">
         <activity
